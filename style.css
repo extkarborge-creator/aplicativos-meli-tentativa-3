@@ -1,0 +1,240 @@
+/* ===========================
+   FONTES E ESTILOS GERAIS
+=========================== */
+body {
+    margin: 0;
+    background: #0b0c0d;
+    color: #ffffff;
+    font-family: 'The Seasons', serif;
+}
+
+/* ===========================
+   CABEÇALHO MELI
+=========================== */
+header {
+    background: #FFE600;
+    color: #000;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: 'The Seasons', serif;
+}
+
+.logo-left img {
+    height: 48px;
+}
+
+.logo-right img {
+    height: 55px; /* tamanho ideal solicitado */
+}
+
+/* ===========================
+   CONTAINER DE APLICATIVOS
+=========================== */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* GRID FLEXÍVEL */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* ===========================
+   CARD DE CADA APLICATIVO
+=========================== */
+.card {
+    background: #16171A;
+    border-radius: 16px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 0 20px rgba(0,0,0,0.45);
+}
+
+/* ÍCONE DO APP */
+.icon-frame {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-frame img {
+    width: 70px;
+    height: 70px;
+    border-radius: 14px;
+}
+
+/* ===========================
+   BOTÕES GOOGLE PLAY / APP STORE
+=========================== */
+
+.store-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0 15px 0;
+}
+
+.store-buttons a {
+    display: inline-block;
+}
+
+.store-icon {
+    width: 110px;       /* tamanho pequeno e nítido */
+    height: auto;
+}
+
+/* ===========================
+   BOTÃO "VER TUTORIAL"
+=========================== */
+.tutorial-open {
+    background: #222;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-family: 'The Seasons', serif;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.tutorial-open:hover {
+    background: #333;
+}
+
+/* ===========================
+   MODAL (POP-UP)
+=========================== */
+
+#tutorial-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.70);
+    z-index: 9999;
+    padding: 20px;
+}
+
+.modal-card {
+    background: #18191C;
+    border-radius: 16px;
+    padding: 28px;
+    width: 90%;
+    max-width: 620px;
+    max-height: 86vh;
+    overflow: auto;
+    color: white;
+}
+
+/* TÍTULO DO POP-UP */
+.modal-card h2 {
+    text-align: center;
+    font-size: 26px;
+    margin: 0 0 18px 0;
+    font-weight: 700;
+    font-family: 'The Seasons', serif;
+}
+
+/* PASSO A PASSO — Open Sans */
+.modal-steps {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-family: 'Open Sans', sans-serif;
+    color: #E7E7E7;
+}
+
+.modal-steps ul {
+    padding-left: 20px;
+}
+
+.modal-steps li {
+    margin-bottom: 8px;
+}
+
+/* VÍDEO */
+.modal-video iframe {
+    width: 100%;
+    height: 260px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* BOTÃO FECHAR */
+.close-btn {
+    background: #222;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'The Seasons', serif;
+    font-size: 15px;
+    font-weight: 600;
+    display: block;
+    margin: 25px auto 0 auto;
+    transition: 0.2s;
+}
+
+.close-btn:hover {
+    background: #333;
+}
+
+/* ===========================
+   RESPONSIVIDADE (CELULAR)
+=========================== */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .modal-card {
+        padding: 20px;
+    }
+
+    .modal-card h2 {
+        font-size: 22px;
+    }
+
+    .modal-video iframe {
+        height: 200px;
+    }
+
+    .store-buttons {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .store-icon {
+        width: 140px;
+    }
+}

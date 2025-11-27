@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicativos Meli</title>
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css2?family=The+Seasons:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo-left">
+        <img src="img/internal_logo.png" alt="Logo Internal Systems">
+    </div>
+
+    <h1>Aplicativos Meli</h1>
+
+    <div class="logo-right">
+        <img src="img/Logotipo_MercadoLivre.png" alt="Logo Mercado Livre">
+    </div>
+</header>
+
+<!-- LISTA DE APPS -->
+<div class="container">
+    <div class="grid">
+
+        <!-- HOLERITE -->
+        <div class="card">
+            <div class="icon-frame"><img src="img/holerite.png"></div>
+            <h3>Holerite Online</h3>
+
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=br.com.wb2b.holeriteonline&hl=pt_BR" target="_blank">
+                    <img src="img/googleplay.png" class="store-icon">
+                </a>
+                <a href="https://apps.apple.com/br/app/holeriteonline-wb2b-procprint/id1234737064" target="_blank">
+                    <img src="img/applestore.png" class="store-icon">
+                </a>
+            </div>
+
+            <button class="tutorial-open" data-app="holerite">Ver Tutorial</button>
+        </div>
+
+        <!-- MYAHGORA -->
+        <div class="card">
+            <div class="icon-frame"><img src="img/myahgora.png"></div>
+            <h3>MyAhgora</h3>
+
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=br.com.ahgora.myahgora&hl=pt_BR" target="_blank">
+                    <img src="img/googleplay.png" class="store-icon">
+                </a>
+                <a href="https://apps.apple.com/br/app/my-ahgora/id1502293191" target="_blank">
+                    <img src="img/applestore.png" class="store-icon">
+                </a>
+            </div>
+
+            <button class="tutorial-open" data-app="myahgora">Ver Tutorial</button>
+        </div>
+
+        <!-- SUCCESSFACTORS -->
+        <div class="card">
+            <div class="icon-frame"><img src="img/successfactors.png"></div>
+            <h3>SuccessFactors</h3>
+
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=com.successfactors.successfactors&pt_BR" target="_blank">
+                    <img src="img/googleplay.png" class="store-icon">
+                </a>
+                <a href="https://apps.apple.com/us/app/sap-successfactors-mobile/id426562526" target="_blank">
+                    <img src="img/applestore.png" class="store-icon">
+                </a>
+            </div>
+
+            <button class="tutorial-open" data-app="successfactors">Ver Tutorial</button>
+        </div>
+
+        <!-- GOOGLE CHAT -->
+        <div class="card">
+            <div class="icon-frame"><img src="img/googlechat.png"></div>
+            <h3>Google Chat</h3>
+
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.dynamite&hl=pt_BR" target="_blank">
+                    <img src="img/googleplay.png" class="store-icon">
+                </a>
+                <a href="https://apps.apple.com/br/app/google-chat/id1163852619" target="_blank">
+                    <img src="img/applestore.png" class="store-icon">
+                </a>
+            </div>
+
+            <button class="tutorial-open" data-app="googchat">Ver Tutorial</button>
+        </div>
+
+        <!-- AUTHENTICATOR -->
+        <div class="card">
+            <div class="icon-frame"><img src="img/authenticator.png"></div>
+            <h3>Google Authenticator</h3>
+
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2" target="_blank">
+                    <img src="img/googleplay.png" class="store-icon">
+                </a>
+                <a href="https://apps.apple.com/br/app/google-authenticator/id388497605" target="_blank">
+                    <img src="img/applestore.png" class="store-icon">
+                </a>
+            </div>
+
+            <button class="tutorial-open" data-app="authenticator">Ver Tutorial</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- MODAL -->
+<div id="tutorial-modal">
+    <div class="modal-card">
+
+        <h2 id="modal-title"></h2>
+
+        <div id="modal-steps" class="modal-steps"></div>
+
+        <div id="modal-video" class="modal-video"></div>
+
+        <button class="close-btn">Fechar</button>
+    </div>
+</div>
+
+<script src="js/modal.js"></script>
+
+</body>
+</html>
